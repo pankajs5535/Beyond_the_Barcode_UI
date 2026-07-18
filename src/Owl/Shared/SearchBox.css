@@ -1,0 +1,105 @@
+ /* ==========================================
+   Search Card
+========================================== */
+
+.search-card {
+    background: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, .05);
+    margin-bottom: 20px;
+}
+
+.search-card-header {
+    padding: 10px 16px;
+    border-bottom: 1px solid #e9ecef;
+    background: #ffffff;
+}
+
+.search-card-header h5 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 600;
+    color: #343a40;
+}
+
+.search-card-body {
+    padding: 16px;
+}
+
+/* ==========================================
+   Labels
+========================================== */
+
+.search-card .form-label {
+    font-size: 13px;
+    font-weight: 500;
+    color: #495057;
+    margin-bottom: 4px;
+}
+
+/* ==========================================
+   Inputs
+========================================== */
+
+.search-card .form-control,
+.search-card .form-select {
+    height: 38px;
+    font-size: 14px;
+    border-radius: 6px;
+    box-shadow: none;
+}
+
+.search-card .form-control:focus,
+.search-card .form-select:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.12rem rgba(13,110,253,.15);
+}
+
+/* ==========================================
+   Search Icon
+========================================== */
+
+.search-card .input-group-text {
+    background: #ffffff;
+    border-right: 0;
+    padding: 0 12px;
+    font-size: 14px;
+}
+
+.search-card .input-group .form-control {
+    border-left: 0;
+}
+
+/* ==========================================
+   Buttons
+========================================== */
+
+.search-card .btn {
+    min-width: 100px;
+    height: 38px;
+    font-size: 14px;
+    font-weight: 500;
+    padding: 0 16px;
+    border-radius: 6px;
+}
+
+/* ==========================================
+   Responsive
+========================================== */
+
+@media (max-width: 992px) {
+
+    .search-card .btn {
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .search-card-body {
+        padding: 14px;
+    }
+
+}

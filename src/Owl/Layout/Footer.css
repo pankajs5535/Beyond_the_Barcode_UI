@@ -1,0 +1,22 @@
+.footer {
+        position: fixed;
+        left: 260px;
+    right: 0;
+    bottom: 0;
+    height: 45px;
+    background: #ffffff;
+    border-top: 1px solid #e5e7eb;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    font-size: 14px;
+    color: #6b7280;
+    z-index: 999;
+}
+
+.footer-left,
+.footer-right {
+    display: flex;
+    align-items: center;
+}

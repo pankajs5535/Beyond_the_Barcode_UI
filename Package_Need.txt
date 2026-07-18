@@ -1,0 +1,7 @@
+npm install react-router-dom
+npm install axios
+npm install bootstrap
+npm install react-icons
+npm install apexcharts react-apexcharts
+
+

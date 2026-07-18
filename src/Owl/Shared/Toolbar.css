@@ -1,0 +1,102 @@
+ /* ==========================================
+   Enterprise Toolbar
+========================================== */
+
+.toolbar-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+
+    background: #ffffff;
+    padding: 8px 12px;
+    margin-bottom: 20px;
+
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,.05);
+}
+
+.toolbar-left,
+.toolbar-right {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex-wrap: wrap;
+}
+
+.toolbar-card .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+
+    height: 32px;
+    padding: 0 8px;
+
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1;
+
+    border-radius: 4px;
+    transition: .2s;
+
+    width: auto;
+    min-width: unset;
+    white-space: nowrap;
+}
+
+.toolbar-card .btn svg {
+    font-size: 11px;
+}
+
+.toolbar-card .btn:hover {
+    transform: translateY(-1px);
+}
+
+/* Remove Bootstrap fixed widths */
+
+.btn-primary,
+.btn-danger,
+.btn-secondary,
+.btn-outline-dark,
+.btn-outline-success,
+.btn-outline-danger,
+.btn-outline-primary {
+    min-width: unset !important;
+    width: auto;
+}
+
+/* ==========================================
+   Responsive
+========================================== */
+
+@media (max-width: 992px) {
+
+    .toolbar-card {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .toolbar-left,
+    .toolbar-right {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .toolbar-left,
+    .toolbar-right {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .toolbar-card .btn {
+        width: 100%;
+    }
+
+}
